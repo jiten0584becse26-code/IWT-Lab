@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>CSS Effects and Animations</title>
+<style>
+body {
+font-family: Arial;
+text-align: center;
+background-color: lightblue;
+}
+h1 {
+color: darkblue;
+animation: heading 2s infinite alternate;
+}
+/* Card Styling */
+.card {
+background-color: white;
+width: 320px;
+padding: 20px;
+margin: 30px auto;
+border-radius: 10px;
+transition: transform 1s;
+animation: fade 2s;
+}
+/* Card Transform and Transition */
+.card:hover {
+transform: translateY(-10px);
+}
+/* Image Styling */
+img {
+width: 250px;
+height: 180px;
+display: block;
+margin: 20px auto;
+border-radius: 10px;
+transition: transform 1s;
+animation: zoom 2s infinite alternate;
+}
+/* Image Transform */
+img:hover {
+transform: scale(1.2);
+}
+/* Button Styling */
+button {
+background-color: blue;
+color: white;
+padding: 12px 20px;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+transition: background-color 1s;
+animation: move 2s infinite alternate;
+}
+/* Button Hover Effect */
+button:hover {
+background-color: darkblue;
+}
+/* Keyframe Animations */
+@keyframes fade {
+from { opacity: 0.3; }
+to { opacity: 1; }
+}
+@keyframes zoom {
+from { transform: scale(0.9); }
+to { transform: scale(1); }
+}
+@keyframes move {
+from { transform: translateX(-20px); }
+to { transform: translateX(20px); }
+}
+@keyframes heading {
+from { opacity: 0.4; }
+to { opacity: 1; }
+}
+</style>
+</head>
+<body>
+<h1>CSS Effects and Animations</h1>
+<div class="card">
+<h2>Welcome to My Website</h2>
+<p>
+CSS transforms, transitions and animations
+make webpages attractive and interactive.
+</p>
+<button>Explore More</button>
+</div>
+</body>
+</html>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Chitkara University Tech Fest</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+* {
+box-sizing: border-box;
+}
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background-color: #f2f2f2;
+}
+header {
+background-color: darkred;
+color: white;
+text-align: center;
+padding: 25px;
+}
+.container {
+width: 90%;
+max-width: 1100px;
+margin: auto;
+}
+section {
+background-color: white;
+padding: 20px;
+margin: 20px 0;
+border-radius: 8px;
+}
+h2 {
+color: darkred;
+text-align: center;
+}
+/* Event Gallery */
+.gallery {
+display: flex;
+justify-content: center;
+align-items: center;
+flex-wrap: wrap;
+gap: 20px;
+}
+.event-card {
+width: 280px;
+padding: 12px;
+text-align: center;
+background-color: #fafafa;
+border-radius: 8px;
+}
+.event-card img {
+width: 100%;
+height: 200px;
+object-fit: cover;
+display: block;
+margin: 0 auto;
+border-radius: 5px;
+}
+/* Event Video */
+.video-container {
+max-width: 650px;
+width: 100%;
+margin: auto;
+}
+.video-container iframe {
+width: 100%;
+height: 365px;
+border: none;
+display: block;
+}
+footer {
+background-color: darkred;
+color: white;
+text-align: center;
+padding: 15px;
+}
+/* Tablet Screen */
+@media screen and (max-width: 768px) {
+header h1 { font-size: 25px; }
+.event-card { width: 45%; }
+}
+/* Mobile Screen */
+@media screen and (max-width: 480px) {
+header { padding: 15px; }
+header h1 { font-size: 20px; }
+.container { width: 95%; }
+section { padding: 12px; }
+.event-card { width: 100%; }
+.video-container iframe { height: 250px; }
+}
+</style>
+</head>
+<body>
+<header>
+<h1>Chitkara University Tech Fest</h1>
+<p>Annual Coding, Robotics and Innovation Event</p>
+</header>
+<div class="container">
+<!-- Event Schedule -->
+<section>
+<h2>Event Schedule</h2>
+<p><b>Date:</b> 15 December 2026</p>
+<p><b>Venue:</b> Zero Ground, Chitkara University</p>
+<h3>Morning Events</h3>
+<ul>
+<li>Keynote Session</li>
+<li>Coding Challenge</li>
+</ul>
+<h3>Afternoon Events</h3>
+<ul>
+<li>Robotics Exhibition</li>
+<li>Web Design Showcase</li>
+</ul>
+</section>
+<!-- Event Highlights -->
+<section>
+<h2>Event Highlights</h2>
+<div class="gallery">
+<div class="event-card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcXg3HCyZTTdMHe6Bh5DsAnOxS-LK3enocgSUMYwBRbn1selX7rnPoqpDk&s=10" alt="Coding Competition">
+<h3>Coding Competition</h3>
+<p>Students participate in coding challenges.</p>
+</div>
+<div class="event-card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVtrvP_dM2KroDdsjmtpJ0xShp_BuFBpjEf4xRt58C-gc6cYR1HCAWwxY&s=10" alt="Robotics Exhibition">
+<h3>Robotics Exhibition</h3>
+<p>Explore innovative robotics projects.</p>
+</div>
+<div class="event-card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTItbT3YnbKeb_hbvdV0NghrwppcPraNCf960IKtB8F2N3SsfoiA2Kp8quj&s=10" alt="Web Design Workshop">
+<h3>Web Design Workshop</h3>
+<p>Learn HTML and CSS through practical activities.</p>
+</div>
+</div>
+</section>
+<!-- Event Media -->
+<section>
+<h2>Event Media</h2>
+<div class="video-container">
+<iframe
+src="https://www.facebook.com/plugins/video.php?href=https://www.facebook.com/ChitkaraU/videos/987331610428245/"
+title="Chitkara University Event Video"
+allowfullscreen>
+</iframe>
+</div>
+<p style="text-align:center;">
+Chitkara University Computer Science Engineering Event
+</p>
+<p style="text-align:center;">
+Watch highlights of our college events.
+</p>
+</section>
+<!-- Quick Event Details -->
+<section>
+<h2>Quick Event Details</h2>
+<p><b>Event Name:</b> Chitkara University Tech Fest</p>
+<p><b>Entry Fee:</b> Free for Students</p>
+<p><b>Registration:</b> Campus Portal / Help Desk</p>
+</section>
+</div>
+<footer>
+<p>Chitkara University, Punjab</p>
+<p>For More Information: www.chitkara.edu.in</p>
+</footer>
+</body>
+</html>

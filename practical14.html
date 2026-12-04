@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+font-family: Arial, sans-serif;
+background-color: #f2f2f2;
+margin: 0;
+}
+h1 {
+color: navy;
+text-align: center;
+}
+h2 {
+color: maroon;
+text-align: center;
+}
+.menu {
+display: flex;
+flex-direction: row;
+flex-wrap: wrap;
+justify-content: center;
+align-items: stretch;
+gap: 20px;
+padding: 20px;
+}
+.item {
+width: 250px;
+flex-grow: 1;
+flex-basis: 220px;
+max-width: 300px;
+padding: 15px;
+border: 3px solid navy;
+background-color: white;
+box-sizing: border-box;
+}
+.item h3 {
+color: maroon;
+margin-top: 0;
+border-bottom: 2px solid navy;
+}
+.price {
+color: green;
+font-weight: bold;
+}
+.f1 { background-color: lightyellow; }
+.f2 { background-color: lightcyan; }
+.f3 { background-color: mistyrose; }
+.f4 { background-color: honeydew; }
+.f5 { background-color: lavender; }
+.f6 { background-color: peachpuff; }
+.demo-column {
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 10px;
+padding: 10px;
+border: 2px solid maroon;
+background-color: white;
+width: 300px;
+margin: 0 auto;
+}
+.demo-space {
+display: flex;
+justify-content: space-between;
+padding: 10px;
+border: 2px solid maroon;
+background-color: white;
+width: 80%;
+margin: 0 auto;
+}
+.small {
+background-color: lightcyan;
+border: 1px solid navy;
+padding: 10px;
+}
+</style>
+</head>
+<body>
+<h1>Food Menu</h1>
+<!-- Flex container with wrapping cards -->
+<div class="menu">
+<div class="item f1">
+<h3>Veg Burger</h3>
+<p>Crispy patty with fresh veggies and sauce.</p>
+<p class="price">Rs. 80</p>
+</div>
+<div class="item f2">
+<h3>Pizza</h3>
+<p>Cheese pizza with tomato and capsicum.</p>
+<p class="price">Rs. 150</p>
+</div>
+<div class="item f3">
+<h3>Pasta</h3>
+<p>Creamy white sauce pasta.</p>
+<p class="price">Rs. 120</p>
+</div>
+<div class="item f4">
+<h3>Sandwich</h3>
+<p>Grilled sandwich with cheese and veggies.</p>
+<p class="price">Rs. 60</p>
+</div>
+<div class="item f5">
+<h3>French Fries</h3>
+<p>Hot and salty fries with ketchup.</p>
+<p class="price">Rs. 70</p>
+</div>
+<div class="item f6">
+<h3>Cold Coffee</h3>
+<p>Chilled coffee with ice cream.</p>
+<p class="price">Rs. 90</p>
+</div>
+</div>
+<!-- Direction demo -->
+<h2>Flex Direction: Column</h2>
+<div class="demo-column">
+<div class="small">Item 1</div>
+<div class="small">Item 2</div>
+<div class="small">Item 3</div>
+</div>
+<!-- Spacing demo -->
+<h2>Justify Content: Space Between</h2>
+<div class="demo-space">
+<div class="small">Item 1</div>
+<div class="small">Item 2</div>
+<div class="small">Item 3</div>
+</div>
+<br>
+</body>
+</html>
