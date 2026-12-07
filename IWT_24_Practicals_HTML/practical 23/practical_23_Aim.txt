@@ -1,0 +1,19 @@
+AIM
+---
+Perform maintenance of the deployed website by updating webpage content, checking and correcting broken links, validating HTML and CSS, and verifying accessibility and responsive behavior across different screen sizes.
+
+CONCEPTS COVERED
+----------------
+Webpage maintenance lifecycle, link validation, basic accessibility enhancements (lang attribute, alt text, high contrast), and content updates.
+
+HTML/CSS ELEMENTS & PROPERTIES USED
+-----------------------------------
+<html lang="en">, <div>, <h1>, <h2>, <p>, <strong>, <a>, <img>, <pre>, inline CSS (background-color, color, text-align, padding, margin, max-width)
+
+WHAT THE PAGE CONTAINS
+----------------------
+An updated Chitkara University Student Notice & Information Portal featuring December 2026 exam notices, verified study resource links, and a Maintenance Log summarizing fixes made.
+
+HOW TO RUN / OBSERVE
+--------------------
+Open the page in a browser, test all internal anchor links (#notices, #resources, #contact) and external URLs, and inspect the Maintenance Log section.

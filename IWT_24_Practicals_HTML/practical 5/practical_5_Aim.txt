@@ -1,0 +1,19 @@
+AIM
+---
+Create a college event webpage incorporating images, audio, and video using appropriate HTML5 elements and attributes.
+
+CONCEPTS COVERED
+----------------
+Internal CSS styling (<style>), HTML5 <audio> controls, embedded video via <iframe>, box styling, and layout centering.
+
+HTML/CSS ELEMENTS & PROPERTIES USED
+-----------------------------------
+<style>, <header>, <div>, <h1>, <h2>, <p>, <b>, <img>, <audio>, <source>, <iframe>, <footer>, CSS (font-family, background-color, padding, margin, width, border-radius)
+
+WHAT THE PAGE CONTAINS
+----------------------
+A College Annual Fest 2026 webpage containing event details, a banner image, an interactive MP3 audio player, an embedded Facebook video frame, and styled card sections.
+
+HOW TO RUN / OBSERVE
+--------------------
+Open the page in a browser with an active internet connection, play the audio track using the built-in controls, and view the embedded video.

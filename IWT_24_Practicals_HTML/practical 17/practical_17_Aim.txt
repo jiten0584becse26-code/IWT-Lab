@@ -1,0 +1,19 @@
+AIM
+---
+Develop a website by applying CSS transforms, transitions, and keyframe animations to images, buttons, cards, and other interface elements.
+
+CONCEPTS COVERED
+----------------
+CSS transitions, 2D transforms (translateX, translateY, scale), @keyframes rules, and animation properties (duration, iteration-count, direction).
+
+HTML/CSS ELEMENTS & PROPERTIES USED
+-----------------------------------
+<div>, <h1>, <h2>, <p>, <button>, CSS (transition, transform: translateY/translateX/scale, @keyframes, animation)
+
+WHAT THE PAGE CONTAINS
+----------------------
+An interactive card showcase featuring a pulsing heading, a fade-in card that lifts upward on hover, and a continuously oscillating button that changes color smoothly on hover.
+
+HOW TO RUN / OBSERVE
+--------------------
+Open the HTML file in a browser to watch the automatic keyframe animations on load, then hover over the card and button to test smooth CSS transitions.

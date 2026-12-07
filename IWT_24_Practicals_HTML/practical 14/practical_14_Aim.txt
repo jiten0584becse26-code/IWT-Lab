@@ -1,0 +1,19 @@
+AIM
+---
+Develop a responsive food menu or product catalogue using CSS Flexbox for alignment, spacing, direction, wrapping, and sizing.
+
+CONCEPTS COVERED
+----------------
+CSS Flexbox (display: flex), flex-direction (row, column), flex-wrap, justify-content (center, space-between), align-items, gap, flex-grow, and flex-basis.
+
+HTML/CSS ELEMENTS & PROPERTIES USED
+-----------------------------------
+<div>, <h1>, <h2>, <h3>, <p>, CSS (display: flex, flex-direction, flex-wrap, justify-content, align-items, gap, flex-grow, flex-basis, max-width)
+
+WHAT THE PAGE CONTAINS
+----------------------
+A responsive Food Menu grid of six cards that wrap automatically, accompanied by standalone demonstrations of flex-direction: column and justify-content: space-between.
+
+HOW TO RUN / OBSERVE
+--------------------
+Open the HTML file in a browser and resize the browser window horizontally to observe how the menu cards grow, shrink, and wrap onto new rows.

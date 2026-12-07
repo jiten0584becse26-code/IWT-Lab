@@ -1,0 +1,19 @@
+AIM
+---
+A responsive college event webpage contains multiple images, CSS files, and media resources. Test the webpage on different browsers and screen sizes, identify compatibility issues, and optimize its images, CSS, and media resources to improve loading performance.
+
+CONCEPTS COVERED
+----------------
+Responsive layout design, Flexbox card gallery, responsive iframe video container, object-fit image scaling, and tablet/mobile media queries (768px and 480px).
+
+HTML/CSS ELEMENTS & PROPERTIES USED
+-----------------------------------
+<meta name="viewport">, <header>, <div>, <section>, <ul>, <li>, <img>, <iframe>, <footer>, CSS (box-sizing: border-box, display: flex, flex-wrap, object-fit: cover, @media)
+
+WHAT THE PAGE CONTAINS
+----------------------
+A Chitkara University Tech Fest page featuring an event schedule, a 3-card Flexbox highlight gallery with images, an embedded Facebook event video, quick registration info, and responsive breakpoints.
+
+HOW TO RUN / OBSERVE
+--------------------
+Open the page in a browser with internet access, play the embedded event video, and test layout responsiveness across desktop, tablet (<=768px), and mobile (<=480px) views.

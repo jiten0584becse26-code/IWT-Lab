@@ -1,0 +1,19 @@
+AIM
+---
+Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other appropriate attributes.
+
+CONCEPTS COVERED
+----------------
+HTML5 native form validation, regular expression patterns (pattern), length/range constraints, placeholders, and specialized input types (email, number).
+
+HTML/CSS ELEMENTS & PROPERTIES USED
+-----------------------------------
+<form>, <input type="text|email|number|password|radio|checkbox">, <select>, <textarea>, <button>, attributes (required, minlength, maxlength, min, max, pattern, placeholder, title)
+
+WHAT THE PAGE CONTAINS
+----------------------
+An upgraded Student Registration Form enforcing strict validation rules such as alphabetic names, 10-digit roll/mobile numbers, valid email format, age limits (16–30), and minimum password lengths.
+
+HOW TO RUN / OBSERVE
+--------------------
+Open the page in a browser, try submitting empty or invalid data (e.g., letters in Roll No or short passwords), and observe the browser's built-in validation tooltips.

@@ -1,0 +1,19 @@
+AIM
+---
+A college website has been developed using HTML5 and CSS3, but some elements are incorrectly aligned, links are not working, and the webpage contains HTML and CSS errors. Identify and correct the errors using Browser Developer Tools and validate the corrected HTML and CSS code.
+
+CONCEPTS COVERED
+----------------
+HTML tag closure verification, CSS property spelling correction, matching fragment identifier links (#about, #courses, #contact), complete external HTTPS URLs, and text alignment.
+
+HTML/CSS ELEMENTS & PROPERTIES USED
+-----------------------------------
+<div>, <h1>, <h2>, <p>, <strong>, <a>, inline CSS (background-color, color, text-align, padding, margin)
+
+WHAT THE PAGE CONTAINS
+----------------------
+A corrected Chitkara University webpage with working top navigation links, properly closed paragraph tags, valid color properties, a complete university website link, and a centered footer.
+
+HOW TO RUN / OBSERVE
+--------------------
+Open the HTML file in a browser, click each navigation link to confirm smooth jumping to sections, and verify that all colors, text alignments, and external links work properly.

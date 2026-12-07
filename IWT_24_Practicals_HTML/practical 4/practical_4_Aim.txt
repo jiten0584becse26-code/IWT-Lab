@@ -1,0 +1,19 @@
+AIM
+---
+Develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks, and navigation links.
+
+CONCEPTS COVERED
+----------------
+Ordered lists (<ol>), unordered lists (<ul>), nested lists, HTML tables (<table>, <tr>, <th>, <td>), and section navigation.
+
+HTML/CSS ELEMENTS & PROPERTIES USED
+-----------------------------------
+<div>, <h1>, <h2>, <p>, <strong>, <a>, <ol>, <ul>, <li>, <table>, <tr>, <th>, <td>, border attribute, inline style (text-align, color, border-top)
+
+WHAT THE PAGE CONTAINS
+----------------------
+An Introduction to Web Technologies course page featuring learning steps, nested HTML5/CSS3 topic breakdowns, a CAT-wise syllabus table, and useful reference links.
+
+HOW TO RUN / OBSERVE
+--------------------
+Open the HTML file in a web browser to view the list hierarchy, nested bullet points, and bordered syllabus table layout.

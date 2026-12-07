@@ -1,0 +1,19 @@
+AIM
+---
+Create a basic HTML5 webpage for a personal profile demonstrating the HTML5 document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
+
+CONCEPTS COVERED
+----------------
+HTML5 boilerplate structure, metadata tags, text formatting elements, external links, mailto links, and internal anchor navigation.
+
+HTML/CSS ELEMENTS & PROPERTIES USED
+-----------------------------------
+<!DOCTYPE html>, <meta>, <title>, <h1>, <h2>, <h3>, <p>, <hr>, <b>, <i>, <em>, <strong>, <mark>, <sup>, <sub>, <del>, <ins>, <small>, <a>, inline style (color)
+
+WHAT THE PAGE CONTAINS
+----------------------
+A personal profile page featuring an About Me section, mathematical/chemical formulas, technical focus with deleted/inserted text, external GitHub/email links, and a Back to Top anchor link.
+
+HOW TO RUN / OBSERVE
+--------------------
+Open the HTML file in any web browser, verify text formatting styles (bold, italic, highlight, sub/superscript), and click the links to test new-tab navigation, email client trigger, and smooth page jump.

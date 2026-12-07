@@ -1,0 +1,19 @@
+AIM
+---
+Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling.
+
+CONCEPTS COVERED
+----------------
+Inline CSS, Internal CSS (<style>), External CSS (<link>), element selectors, class selectors (.highlight), ID selectors (#intro), and combined selectors (div.highlight).
+
+HTML/CSS ELEMENTS & PROPERTIES USED
+-----------------------------------
+<link rel="stylesheet">, <style>, <div>, <span>, <h1>, <h2>, <p>, <strong>, CSS (font-family, background-color, color, text-transform, line-height, text-decoration, padding, width)
+
+WHAT THE PAGE CONTAINS
+----------------------
+A "My College Life" webpage showcasing personal introduction, education, hobbies, and goals styled simultaneously using external stylesheet linking, internal CSS rules, and inline styles.
+
+HOW TO RUN / OBSERVE
+--------------------
+Open the page in a browser, press F12 to open DevTools, inspect elements like #intro and .highlight, and observe how styles from different CSS sources apply.

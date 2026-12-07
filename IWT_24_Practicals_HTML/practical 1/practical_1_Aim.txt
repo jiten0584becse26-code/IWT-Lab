@@ -1,0 +1,19 @@
+AIM
+---
+Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.
+
+CONCEPTS COVERED
+----------------
+Client-server model, HTTP request/response cycle, TCP/IP layers (Application, Transport, Internet, Network).
+
+HTML/CSS ELEMENTS & PROPERTIES USED
+-----------------------------------
+<h1>, <h2>, <p>, <strong>, <img>, <pre>, <br>
+
+WHAT THE PAGE CONTAINS
+----------------------
+Shows how a browser (client) asks a server for a page and the server replies with HTML/CSS/images plus a status code.
+
+HOW TO RUN / OBSERVE
+--------------------
+Open the page, press F12, go to the Network tab, reload (Ctrl+R), click the main document and inspect Request Headers, Response Headers and Status Code (e.g. 200 OK).

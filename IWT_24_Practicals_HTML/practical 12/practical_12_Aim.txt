@@ -1,0 +1,19 @@
+AIM
+---
+Create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with specificity, and inheritance.
+
+CONCEPTS COVERED
+----------------
+CSS selector types, parent-to-child inheritance, combinators (> and space), attribute selectors (input[type="..."]), and specificity hierarchy (Inline > ID > Class > Element).
+
+HTML/CSS ELEMENTS & PROPERTIES USED
+-----------------------------------
+<div>, <span>, <form>, <input>, <h1>, <h2>, <h3>, <p>, CSS selectors (#id, .class, div p, #profile > p, input[type="text"], h2, h3)
+
+WHAT THE PAGE CONTAINS
+----------------------
+A Student Profile page featuring a dedicated Specificity Demo section comparing class, ID, and inline color overrides, plus an attribute-styled contact form.
+
+HOW TO RUN / OBSERVE
+--------------------
+Open the HTML file in a browser, inspect the "Specificity Demo" paragraphs in DevTools (F12) to see crossed-out overridden CSS rules, and view the styled form inputs.

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+font-family: Arial, sans-serif;
+background-color: #f2f2f2;
+}
+h1 {
+color: navy;
+text-align: center;
+}
+h2 {
+color: maroon;
+}
+/* PSEUDO-CLASSES */
+a {
+color: navy;
+text-decoration: none;
+}
+a:hover {
+color: white;
+background-color: maroon;
+}
+a:active {
+color: yellow;
+}
+a:visited {
+color: purple;
+}
+button {
+background-color: navy;
+color: white;
+padding: 10px;
+border: none;
+}
+button:hover {
+background-color: green;
+}
+button:active {
+background-color: red;
+}
+input:focus {
+background-color: lightyellow;
+border: 2px solid maroon;
+}
+li:first-child {
+color: maroon;
+font-weight: bold;
+}
+li:last-child {
+color: green;
+font-weight: bold;
+}
+li:nth-child(2) {
+color: blue;
+}
+/* PSEUDO-ELEMENTS */
+.note::before {
+content: "Note: ";
+color: maroon;
+font-weight: bold;
+}
+.note::after {
+content: " (Important)";
+color: green;
+}
+.title::before {
+content: "★ ";
+color: gold;
+}
+.title::after {
+content: " ★";
+color: gold;
+}
+.intro::first-letter {
+font-size: 40px;
+color: maroon;
+font-weight: bold;
+}
+.intro::first-line {
+color: navy;
+font-weight: bold;
+}
+.link::after {
+content: " →";
+}
+</style>
+</head>
+<body>
+<h1 class="title">My Profile Page</h1>
+<h2>About Me</h2>
+<p class="intro">My name is Jiten and I am a B.E. 1st year student at Chitkara
+University. I am from Fatehabad, Haryana. I like Playing, travelling and reading.</p>
+<h2>My Hobbies (List)</h2>
+<ul>
+<li>Playing</li>
+<li>Travelling</li>
+<li>Reading</li>
+</ul>
+<h2>Useful Links (Hover on them)</h2>
+<p><a class="link" href="https://www.chitkara.edu.in">Chitkara University</a></p>
+<p><a class="link" href="https://www.google.com">Google</a></p>
+<p><a class="link" href="https://www.wikipedia.org">Wikipedia</a></p>
+<h2>Button (Hover and Click it)</h2>
+<button type="button">Click Me</button>
+<h2>Form (Click inside the box)</h2>
+<form>
+<p>Name: <input type="text" name="name"></p>
+<p>Email: <input type="text" name="email"></p>
+</form>
+</body>
+</html>

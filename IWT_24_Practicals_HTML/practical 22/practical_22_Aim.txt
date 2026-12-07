@@ -1,0 +1,19 @@
+AIM
+---
+Deploy a tested and optimized static website on GitHub Pages. Create and configure the repository, upload the required website file.
+
+CONCEPTS COVERED
+----------------
+Static webpage architecture, self-contained inline styling, responsive image scaling (max-width: 100%), preformatted deployment summary, and cross-device layout verification.
+
+HTML/CSS ELEMENTS & PROPERTIES USED
+-----------------------------------
+<div>, <h1>, <h2>, <p>, <strong>, <img>, <pre>, inline CSS (font-family, background-color, text-align, padding, margin, max-width, height: auto)
+
+WHAT THE PAGE CONTAINS
+----------------------
+A static Student Information Page explaining static hosting benefits, displaying a scalable HTML5 logo preview, and summarizing GitHub Pages deployment status in a <pre> block.
+
+HOW TO RUN / OBSERVE
+--------------------
+Open the HTML file directly in a browser (or host it as index.html on GitHub Pages) and verify clean rendering on both desktop and mobile viewports.

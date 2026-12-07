@@ -1,0 +1,19 @@
+AIM
+---
+Develop any webpage with pseudo-classes and pseudo-elements. Use pseudo elements ::before and ::after to insert decorative or functional content without modifying HTML.
+
+CONCEPTS COVERED
+----------------
+Dynamic pseudo-classes (:hover, :active, :visited, :focus), structural pseudo-classes (:first-child, :last-child, :nth-child), and pseudo-elements (::before, ::after, ::first-letter, ::first-line).
+
+HTML/CSS ELEMENTS & PROPERTIES USED
+-----------------------------------
+<h1>, <h2>, <p>, <ul>, <li>, <a>, <button>, <form>, <input>, CSS (:hover, :active, :visited, :focus, :first-child, :last-child, :nth-child(2), ::before, ::after, ::first-letter, ::first-line)
+
+WHAT THE PAGE CONTAINS
+----------------------
+A Profile Page featuring drop-cap first letters, decorative star symbols around headings, custom-colored list items, interactive link/button hover states, and focus-highlighted form inputs.
+
+HOW TO RUN / OBSERVE
+--------------------
+Open the page in a browser, hover over links and the button, click inside the text input fields to trigger :focus, and observe the generated pseudo-element symbols.

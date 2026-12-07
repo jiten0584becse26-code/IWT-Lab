@@ -1,0 +1,19 @@
+AIM
+---
+A college wants to collect student information through an online registration portal. Create an HTML5 form using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas, and buttons.
+
+CONCEPTS COVERED
+----------------
+HTML forms (<form>), text/password inputs, radio buttons, checkboxes, dropdown menus (<select>), multi-line text areas, and form action buttons.
+
+HTML/CSS ELEMENTS & PROPERTIES USED
+-----------------------------------
+<form>, <input type="text|password|radio|checkbox">, <select>, <option>, <textarea>, <button type="submit|reset">, <div>, <h1>, <h2>, <p>, <strong>
+
+WHAT THE PAGE CONTAINS
+----------------------
+A Student Registration Form collecting personal details, passwords, gender selection, multiple hobby checkboxes, course/year dropdowns, address text area, and Submit/Reset buttons.
+
+HOW TO RUN / OBSERVE
+--------------------
+Open the HTML file in a browser, fill in all form fields, test single-selection on radio buttons vs. multi-selection on checkboxes, and click Reset to clear inputs.

@@ -1,0 +1,19 @@
+AIM
+---
+Improve the college/student webpage by implementing semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, keyboard friendly navigation, and appropriate accessibility features to make the webpage usable by a wider range of users.
+
+CONCEPTS COVERED
+----------------
+Web accessibility (skip links, focus outlines, ARIA labels/live regions, form fieldsets/labels), CSS box-sizing reset, and basic DOM event handling.
+
+HTML/CSS ELEMENTS & PROPERTIES USED
+-----------------------------------
+<header>, <nav>, <main>, <section>, <article>, <footer>, <fieldset>, <legend>, <label>, <input>, <select>, <textarea>, <button>, attributes (aria-label, aria-labelledby, aria-live, role, autocomplete), CSS (:focus, box-shadow), inline JS
+
+WHAT THE PAGE CONTAINS
+----------------------
+An ABC College Student Portal with a keyboard-accessible skip link, high-visibility focus rings, course cards, interactive service status message, and a live-updating feedback form.
+
+HOW TO RUN / OBSERVE
+--------------------
+Open the page in a browser, press the Tab key to observe the "Skip to main content" link and focus outlines, and click the buttons to see live status updates.

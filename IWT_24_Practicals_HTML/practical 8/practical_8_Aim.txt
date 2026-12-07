@@ -1,0 +1,19 @@
+AIM
+---
+Prepare an online college course webpage using suitable meta tags, favicon, page title, semantic elements, headings, and basic SEO practices.
+
+CONCEPTS COVERED
+----------------
+HTML <head> metadata (charset, viewport, description, keywords, author), favicon integration, semantic <main> layout, and internal CSS styling.
+
+HTML/CSS ELEMENTS & PROPERTIES USED
+-----------------------------------
+<meta>, <link rel="icon">, <style>, <header>, <nav>, <main>, <section>, <footer>, <h1>, <h2>, <h3>, <p>, <img>, <a>, CSS (text-decoration, border-radius, margin, padding)
+
+WHAT THE PAGE CONTAINS
+----------------------
+An Online Learning College webpage featuring SEO meta tags, a top navigation bar, Home welcome banner with image, Courses overview, About Us, and Contact sections.
+
+HOW TO RUN / OBSERVE
+--------------------
+Open the page in a browser, inspect the <head> tags using View Page Source (Ctrl+U), check the browser tab title/favicon, and navigate through sections.

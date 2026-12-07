@@ -1,0 +1,19 @@
+AIM
+---
+Develop a Web Page Layout using Bootstrap Grid System and Utility Classes.
+
+CONCEPTS COVERED
+----------------
+Bootstrap 5 CDN integration, responsive 12-column grid (container, row, col-md-*, col-sm-*, col-lg-*), spacing utilities, background colors, and typography utilities.
+
+HTML/CSS ELEMENTS & PROPERTIES USED
+-----------------------------------
+<link href="...bootstrap.min.css">, <div>, <h1>, <h2>, <h3>, <h5>, <p>, Bootstrap classes (container, row, col-md-4, col-md-8, col-sm-6, col-lg-3, g-3, bg-*, text-*, p-*, mt-*, shadow-sm, rounded)
+
+WHAT THE PAGE CONTAINS
+----------------------
+A Chitkara University showcase page demonstrating a 3-column highlight grid, an asymmetric 8+4 content/sidebar layout, a 4-column responsive academic programs grid, and text alignment utilities.
+
+HOW TO RUN / OBSERVE
+--------------------
+Open the HTML file in a browser with internet access (to load Bootstrap CDN) and resize the window to see the grid columns stack responsively.

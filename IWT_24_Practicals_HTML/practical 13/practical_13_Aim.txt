@@ -1,0 +1,19 @@
+AIM
+---
+Design a product/service card layout using margins, padding, borders, backgrounds, width, height, and the CSS box-sizing property.
+
+CONCEPTS COVERED
+----------------
+CSS Box Model components, inline-block card layouts, and the difference between box-sizing: content-box and box-sizing: border-box.
+
+HTML/CSS ELEMENTS & PROPERTIES USED
+-----------------------------------
+<div>, <h1>, <h2>, <p>, <b>, CSS (display: inline-block, width, height, padding, margin, border, box-sizing: content-box | border-box)
+
+WHAT THE PAGE CONTAINS
+----------------------
+A set of four color-coded Course Cards (SPC, IWT, LAC, FCS) followed by two comparison boxes demonstrating how padding and borders expand total width in content-box versus staying fixed in border-box.
+
+HOW TO RUN / OBSERVE
+--------------------
+Open the page in a browser, open DevTools (F12), hover over .box1 and .box2 in the Elements panel to inspect their computed dimensions in the Box Model diagram.

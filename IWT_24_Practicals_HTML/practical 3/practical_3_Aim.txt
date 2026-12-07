@@ -1,0 +1,19 @@
+AIM
+---
+Build a department webpage using semantic HTML5 elements such as <header>, <nav>, <section>, <article>, <aside>, <footer>.
+
+CONCEPTS COVERED
+----------------
+HTML5 semantic layout (<header>, <nav>, <section>, <article>, <aside>, <footer>), internal page jumping via fragment identifiers (#id).
+
+HTML/CSS ELEMENTS & PROPERTIES USED
+-----------------------------------
+<header>, <nav>, <section>, <article>, <aside>, <footer>, <h1>, <h2>, <p>, <strong>, <a>, inline style (text-align, color)
+
+WHAT THE PAGE CONTAINS
+----------------------
+A Computer Science Engineering Department page divided into About, Topics (Programming, Web Development, AI, Databases & Networks), Faculty, Career Opportunities, News & Events sidebar, and Contact footer.
+
+HOW TO RUN / OBSERVE
+--------------------
+Open the page in a browser, click the navigation bar links at the top to jump directly to specific sections, and inspect the semantic DOM tree in Developer Tools (F12).

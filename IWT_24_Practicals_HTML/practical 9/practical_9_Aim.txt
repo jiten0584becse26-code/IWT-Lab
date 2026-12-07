@@ -1,0 +1,19 @@
+AIM
+---
+Create a college/student portal webpage with a well-organized navigation menu, clearly structured content sections, buttons, forms, and feedback messages. Apply basic UI/UX principles to ensure that the interface is intuitive, consistent, and easy to navigate.
+
+CONCEPTS COVERED
+----------------
+Multi-section portal layout, styled notification banners, HTML tables with cellpadding, button-wrapped links, and form controls.
+
+HTML/CSS ELEMENTS & PROPERTIES USED
+-----------------------------------
+<header>, <nav>, <section>, <footer>, <div>, <ul>, <li>, <table>, <tr>, <th>, <td>, <form>, <input>, <select>, <textarea>, <button>, <a>, inline style
+
+WHAT THE PAGE CONTAINS
+----------------------
+A Chitkara Student Portal displaying a welcome alert box, campus notices list, weekly class timetable table, quick link buttons, and a validated feedback form with confirmation banner.
+
+HOW TO RUN / OBSERVE
+--------------------
+Open the HTML file in a browser, navigate via the top menu, inspect the timetable structure, and test submitting the feedback form.

@@ -1,0 +1,19 @@
+AIM
+---
+Build a student portal interface using Bootstrap Navbar, responsive navigation, forms, buttons, cards, and grid components.
+
+CONCEPTS COVERED
+----------------
+Bootstrap 5 responsive collapsible navbar, card components, button styles, form controls (form-control, form-select, form-label), and responsive grid breakpoints.
+
+HTML/CSS ELEMENTS & PROPERTIES USED
+-----------------------------------
+<nav>, <div>, <ul>, <li>, <a>, <button>, <form>, <input>, <select>, <footer>, <script src="...bootstrap.bundle.min.js">, Bootstrap classes (navbar, navbar-expand-md, collapse, card, btn, form-control, form-select)
+
+WHAT THE PAGE CONTAINS
+----------------------
+A responsive Student Portal with a collapsible mobile hamburger menu, welcome hero box, responsive course cards grid, styled registration form, and dark footer.
+
+HOW TO RUN / OBSERVE
+--------------------
+Open the page in a browser, shrink the window width below 768px to test the hamburger toggle menu, and interact with the form inputs and buttons.

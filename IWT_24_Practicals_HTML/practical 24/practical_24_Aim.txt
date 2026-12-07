@@ -1,0 +1,19 @@
+AIM
+---
+Develop and deploy a complete responsive website integrating HTML5, CSS3, Bootstrap, testing, optimization, and deployment techniques as a mini project.
+
+CONCEPTS COVERED
+----------------
+Mini-project integration using Bootstrap 5 grid (container, row, col-md-6), Bootstrap button classes, responsive images, and clean section organization.
+
+HTML/CSS ELEMENTS & PROPERTIES USED
+-----------------------------------
+<meta name="viewport">, <link href="...bootstrap.min.css">, <div>, <h1>, <h2>, <p>, <strong>, <a>, <img>, <pre>, Bootstrap classes (container, row, col-md-6, btn, btn-light, btn-dark, btn-sm)
+
+WHAT THE PAGE CONTAINS
+----------------------
+A Chitkara University College Clubs mini-project page showcasing Coding & Tech Club and Cultural & Arts Club cards side-by-side, along with step-by-step club joining instructions.
+
+HOW TO RUN / OBSERVE
+--------------------
+Open the page in a browser with internet access, click the header action buttons to jump to sections, and resize the browser to verify that the two-column club cards stack on smaller screens.
